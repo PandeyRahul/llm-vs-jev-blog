@@ -1,0 +1,20 @@
+{"text": "I was charged twice for my subscription this month. Please refund the duplicate payment.", "department": "billing", "urgent": false}
+{"text": "Our whole team is locked out of the dashboard and we have a client demo in 30 minutes. Please help NOW.", "department": "technical", "urgent": true}
+{"text": "Hi, could you tell me what the Enterprise plan includes and whether you offer volume discounts for 200 seats?", "department": "sales", "urgent": false}
+{"text": "The export to CSV button does nothing when I click it in Firefox. Chrome works fine, so I can manage for now.", "department": "technical", "urgent": false}
+{"text": "My card was declined and it says my account will be suspended today. We run payroll on this, please sort it out immediately.", "department": "billing", "urgent": true}
+{"text": "Can I get a copy of the invoice for October? My accountant needs it at some point before the tax season.", "department": "billing", "urgent": false}
+{"text": "Production API has been returning 500 errors for every request since 9am. We are losing orders every minute.", "department": "technical", "urgent": true}
+{"text": "We're comparing you with two other vendors. Could someone walk us through a demo next month?", "department": "sales", "urgent": false}
+{"text": "How do I change the timezone in my profile settings? I can't find the option.", "department": "technical", "urgent": false}
+{"text": "We want to sign the annual contract, but our budget expires at 5pm today. Can someone send the order form right away?", "department": "sales", "urgent": true}
+{"text": "I cancelled in March but I am still seeing a monthly charge on my bank statement. No rush, but I'd like the money back.", "department": "billing", "urgent": false}
+{"text": "Someone I don't recognise has logged in to our admin account and is deleting files right now.", "department": "technical", "urgent": true}
+{"text": "Great, another update, and now the app crashes every time I open a report. Love it. Whenever you get around to it, I guess.", "department": "technical", "urgent": false}
+{"text": "I'm on the free tier and thinking about upgrading. What would I actually get with Pro that I don't have now?", "department": "sales", "urgent": false}
+{"text": "I upgraded to Pro and paid, but the Pro features still don't show up in my account even after logging out and in again.", "department": "technical", "urgent": false}
+{"text": "The checkout page on your site throws an error when I try to buy 50 more licences. What is the price for 50, and can I just order through you?", "department": "sales", "urgent": false}
+{"text": "Please update the VAT number and company address that appear on our future invoices.", "department": "billing", "urgent": false}
+{"text": "You billed us 12,000 instead of 1,200 and the bank is pulling the money tonight. This will overdraw our account.", "department": "billing", "urgent": true}
+{"text": "Webhook deliveries are arriving about ten minutes late. It isn't blocking us, but it would be good to know why.", "department": "technical", "urgent": false}
+{"text": "Do you have a reseller or partner programme? We're an agency and several of our clients could use your product.", "department": "sales", "urgent": false}
