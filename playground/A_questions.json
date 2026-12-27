@@ -1,0 +1,342 @@
+{
+  "department_00": {
+    "type": "choice",
+    "instructions": "Which department should handle the support ticket in `ticket_00`?",
+    "criteria": {
+      "billing": "Charges, refunds, invoices, payment methods, billing details",
+      "technical": "Bugs, errors, outages, login or security problems, how to use the product",
+      "sales": "Pricing questions, plans, demos, new purchases, contracts, partnerships"
+    }
+  },
+  "is_urgent_00": {
+    "type": "noul",
+    "instructions": "Is the ticket in `ticket_00` urgent?",
+    "criteria": {
+      "true": "Needs action today: an outage, a security incident, a hard deadline, or money being lost now",
+      "false": "Can wait for the normal queue without serious harm"
+    }
+  },
+  "department_01": {
+    "type": "choice",
+    "instructions": "Which department should handle the support ticket in `ticket_01`?",
+    "criteria": {
+      "billing": "Charges, refunds, invoices, payment methods, billing details",
+      "technical": "Bugs, errors, outages, login or security problems, how to use the product",
+      "sales": "Pricing questions, plans, demos, new purchases, contracts, partnerships"
+    }
+  },
+  "is_urgent_01": {
+    "type": "noul",
+    "instructions": "Is the ticket in `ticket_01` urgent?",
+    "criteria": {
+      "true": "Needs action today: an outage, a security incident, a hard deadline, or money being lost now",
+      "false": "Can wait for the normal queue without serious harm"
+    }
+  },
+  "department_02": {
+    "type": "choice",
+    "instructions": "Which department should handle the support ticket in `ticket_02`?",
+    "criteria": {
+      "billing": "Charges, refunds, invoices, payment methods, billing details",
+      "technical": "Bugs, errors, outages, login or security problems, how to use the product",
+      "sales": "Pricing questions, plans, demos, new purchases, contracts, partnerships"
+    }
+  },
+  "is_urgent_02": {
+    "type": "noul",
+    "instructions": "Is the ticket in `ticket_02` urgent?",
+    "criteria": {
+      "true": "Needs action today: an outage, a security incident, a hard deadline, or money being lost now",
+      "false": "Can wait for the normal queue without serious harm"
+    }
+  },
+  "department_03": {
+    "type": "choice",
+    "instructions": "Which department should handle the support ticket in `ticket_03`?",
+    "criteria": {
+      "billing": "Charges, refunds, invoices, payment methods, billing details",
+      "technical": "Bugs, errors, outages, login or security problems, how to use the product",
+      "sales": "Pricing questions, plans, demos, new purchases, contracts, partnerships"
+    }
+  },
+  "is_urgent_03": {
+    "type": "noul",
+    "instructions": "Is the ticket in `ticket_03` urgent?",
+    "criteria": {
+      "true": "Needs action today: an outage, a security incident, a hard deadline, or money being lost now",
+      "false": "Can wait for the normal queue without serious harm"
+    }
+  },
+  "department_04": {
+    "type": "choice",
+    "instructions": "Which department should handle the support ticket in `ticket_04`?",
+    "criteria": {
+      "billing": "Charges, refunds, invoices, payment methods, billing details",
+      "technical": "Bugs, errors, outages, login or security problems, how to use the product",
+      "sales": "Pricing questions, plans, demos, new purchases, contracts, partnerships"
+    }
+  },
+  "is_urgent_04": {
+    "type": "noul",
+    "instructions": "Is the ticket in `ticket_04` urgent?",
+    "criteria": {
+      "true": "Needs action today: an outage, a security incident, a hard deadline, or money being lost now",
+      "false": "Can wait for the normal queue without serious harm"
+    }
+  },
+  "department_05": {
+    "type": "choice",
+    "instructions": "Which department should handle the support ticket in `ticket_05`?",
+    "criteria": {
+      "billing": "Charges, refunds, invoices, payment methods, billing details",
+      "technical": "Bugs, errors, outages, login or security problems, how to use the product",
+      "sales": "Pricing questions, plans, demos, new purchases, contracts, partnerships"
+    }
+  },
+  "is_urgent_05": {
+    "type": "noul",
+    "instructions": "Is the ticket in `ticket_05` urgent?",
+    "criteria": {
+      "true": "Needs action today: an outage, a security incident, a hard deadline, or money being lost now",
+      "false": "Can wait for the normal queue without serious harm"
+    }
+  },
+  "department_06": {
+    "type": "choice",
+    "instructions": "Which department should handle the support ticket in `ticket_06`?",
+    "criteria": {
+      "billing": "Charges, refunds, invoices, payment methods, billing details",
+      "technical": "Bugs, errors, outages, login or security problems, how to use the product",
+      "sales": "Pricing questions, plans, demos, new purchases, contracts, partnerships"
+    }
+  },
+  "is_urgent_06": {
+    "type": "noul",
+    "instructions": "Is the ticket in `ticket_06` urgent?",
+    "criteria": {
+      "true": "Needs action today: an outage, a security incident, a hard deadline, or money being lost now",
+      "false": "Can wait for the normal queue without serious harm"
+    }
+  },
+  "department_07": {
+    "type": "choice",
+    "instructions": "Which department should handle the support ticket in `ticket_07`?",
+    "criteria": {
+      "billing": "Charges, refunds, invoices, payment methods, billing details",
+      "technical": "Bugs, errors, outages, login or security problems, how to use the product",
+      "sales": "Pricing questions, plans, demos, new purchases, contracts, partnerships"
+    }
+  },
+  "is_urgent_07": {
+    "type": "noul",
+    "instructions": "Is the ticket in `ticket_07` urgent?",
+    "criteria": {
+      "true": "Needs action today: an outage, a security incident, a hard deadline, or money being lost now",
+      "false": "Can wait for the normal queue without serious harm"
+    }
+  },
+  "department_08": {
+    "type": "choice",
+    "instructions": "Which department should handle the support ticket in `ticket_08`?",
+    "criteria": {
+      "billing": "Charges, refunds, invoices, payment methods, billing details",
+      "technical": "Bugs, errors, outages, login or security problems, how to use the product",
+      "sales": "Pricing questions, plans, demos, new purchases, contracts, partnerships"
+    }
+  },
+  "is_urgent_08": {
+    "type": "noul",
+    "instructions": "Is the ticket in `ticket_08` urgent?",
+    "criteria": {
+      "true": "Needs action today: an outage, a security incident, a hard deadline, or money being lost now",
+      "false": "Can wait for the normal queue without serious harm"
+    }
+  },
+  "department_09": {
+    "type": "choice",
+    "instructions": "Which department should handle the support ticket in `ticket_09`?",
+    "criteria": {
+      "billing": "Charges, refunds, invoices, payment methods, billing details",
+      "technical": "Bugs, errors, outages, login or security problems, how to use the product",
+      "sales": "Pricing questions, plans, demos, new purchases, contracts, partnerships"
+    }
+  },
+  "is_urgent_09": {
+    "type": "noul",
+    "instructions": "Is the ticket in `ticket_09` urgent?",
+    "criteria": {
+      "true": "Needs action today: an outage, a security incident, a hard deadline, or money being lost now",
+      "false": "Can wait for the normal queue without serious harm"
+    }
+  },
+  "department_10": {
+    "type": "choice",
+    "instructions": "Which department should handle the support ticket in `ticket_10`?",
+    "criteria": {
+      "billing": "Charges, refunds, invoices, payment methods, billing details",
+      "technical": "Bugs, errors, outages, login or security problems, how to use the product",
+      "sales": "Pricing questions, plans, demos, new purchases, contracts, partnerships"
+    }
+  },
+  "is_urgent_10": {
+    "type": "noul",
+    "instructions": "Is the ticket in `ticket_10` urgent?",
+    "criteria": {
+      "true": "Needs action today: an outage, a security incident, a hard deadline, or money being lost now",
+      "false": "Can wait for the normal queue without serious harm"
+    }
+  },
+  "department_11": {
+    "type": "choice",
+    "instructions": "Which department should handle the support ticket in `ticket_11`?",
+    "criteria": {
+      "billing": "Charges, refunds, invoices, payment methods, billing details",
+      "technical": "Bugs, errors, outages, login or security problems, how to use the product",
+      "sales": "Pricing questions, plans, demos, new purchases, contracts, partnerships"
+    }
+  },
+  "is_urgent_11": {
+    "type": "noul",
+    "instructions": "Is the ticket in `ticket_11` urgent?",
+    "criteria": {
+      "true": "Needs action today: an outage, a security incident, a hard deadline, or money being lost now",
+      "false": "Can wait for the normal queue without serious harm"
+    }
+  },
+  "department_12": {
+    "type": "choice",
+    "instructions": "Which department should handle the support ticket in `ticket_12`?",
+    "criteria": {
+      "billing": "Charges, refunds, invoices, payment methods, billing details",
+      "technical": "Bugs, errors, outages, login or security problems, how to use the product",
+      "sales": "Pricing questions, plans, demos, new purchases, contracts, partnerships"
+    }
+  },
+  "is_urgent_12": {
+    "type": "noul",
+    "instructions": "Is the ticket in `ticket_12` urgent?",
+    "criteria": {
+      "true": "Needs action today: an outage, a security incident, a hard deadline, or money being lost now",
+      "false": "Can wait for the normal queue without serious harm"
+    }
+  },
+  "department_13": {
+    "type": "choice",
+    "instructions": "Which department should handle the support ticket in `ticket_13`?",
+    "criteria": {
+      "billing": "Charges, refunds, invoices, payment methods, billing details",
+      "technical": "Bugs, errors, outages, login or security problems, how to use the product",
+      "sales": "Pricing questions, plans, demos, new purchases, contracts, partnerships"
+    }
+  },
+  "is_urgent_13": {
+    "type": "noul",
+    "instructions": "Is the ticket in `ticket_13` urgent?",
+    "criteria": {
+      "true": "Needs action today: an outage, a security incident, a hard deadline, or money being lost now",
+      "false": "Can wait for the normal queue without serious harm"
+    }
+  },
+  "department_14": {
+    "type": "choice",
+    "instructions": "Which department should handle the support ticket in `ticket_14`?",
+    "criteria": {
+      "billing": "Charges, refunds, invoices, payment methods, billing details",
+      "technical": "Bugs, errors, outages, login or security problems, how to use the product",
+      "sales": "Pricing questions, plans, demos, new purchases, contracts, partnerships"
+    }
+  },
+  "is_urgent_14": {
+    "type": "noul",
+    "instructions": "Is the ticket in `ticket_14` urgent?",
+    "criteria": {
+      "true": "Needs action today: an outage, a security incident, a hard deadline, or money being lost now",
+      "false": "Can wait for the normal queue without serious harm"
+    }
+  },
+  "department_15": {
+    "type": "choice",
+    "instructions": "Which department should handle the support ticket in `ticket_15`?",
+    "criteria": {
+      "billing": "Charges, refunds, invoices, payment methods, billing details",
+      "technical": "Bugs, errors, outages, login or security problems, how to use the product",
+      "sales": "Pricing questions, plans, demos, new purchases, contracts, partnerships"
+    }
+  },
+  "is_urgent_15": {
+    "type": "noul",
+    "instructions": "Is the ticket in `ticket_15` urgent?",
+    "criteria": {
+      "true": "Needs action today: an outage, a security incident, a hard deadline, or money being lost now",
+      "false": "Can wait for the normal queue without serious harm"
+    }
+  },
+  "department_16": {
+    "type": "choice",
+    "instructions": "Which department should handle the support ticket in `ticket_16`?",
+    "criteria": {
+      "billing": "Charges, refunds, invoices, payment methods, billing details",
+      "technical": "Bugs, errors, outages, login or security problems, how to use the product",
+      "sales": "Pricing questions, plans, demos, new purchases, contracts, partnerships"
+    }
+  },
+  "is_urgent_16": {
+    "type": "noul",
+    "instructions": "Is the ticket in `ticket_16` urgent?",
+    "criteria": {
+      "true": "Needs action today: an outage, a security incident, a hard deadline, or money being lost now",
+      "false": "Can wait for the normal queue without serious harm"
+    }
+  },
+  "department_17": {
+    "type": "choice",
+    "instructions": "Which department should handle the support ticket in `ticket_17`?",
+    "criteria": {
+      "billing": "Charges, refunds, invoices, payment methods, billing details",
+      "technical": "Bugs, errors, outages, login or security problems, how to use the product",
+      "sales": "Pricing questions, plans, demos, new purchases, contracts, partnerships"
+    }
+  },
+  "is_urgent_17": {
+    "type": "noul",
+    "instructions": "Is the ticket in `ticket_17` urgent?",
+    "criteria": {
+      "true": "Needs action today: an outage, a security incident, a hard deadline, or money being lost now",
+      "false": "Can wait for the normal queue without serious harm"
+    }
+  },
+  "department_18": {
+    "type": "choice",
+    "instructions": "Which department should handle the support ticket in `ticket_18`?",
+    "criteria": {
+      "billing": "Charges, refunds, invoices, payment methods, billing details",
+      "technical": "Bugs, errors, outages, login or security problems, how to use the product",
+      "sales": "Pricing questions, plans, demos, new purchases, contracts, partnerships"
+    }
+  },
+  "is_urgent_18": {
+    "type": "noul",
+    "instructions": "Is the ticket in `ticket_18` urgent?",
+    "criteria": {
+      "true": "Needs action today: an outage, a security incident, a hard deadline, or money being lost now",
+      "false": "Can wait for the normal queue without serious harm"
+    }
+  },
+  "department_19": {
+    "type": "choice",
+    "instructions": "Which department should handle the support ticket in `ticket_19`?",
+    "criteria": {
+      "billing": "Charges, refunds, invoices, payment methods, billing details",
+      "technical": "Bugs, errors, outages, login or security problems, how to use the product",
+      "sales": "Pricing questions, plans, demos, new purchases, contracts, partnerships"
+    }
+  },
+  "is_urgent_19": {
+    "type": "noul",
+    "instructions": "Is the ticket in `ticket_19` urgent?",
+    "criteria": {
+      "true": "Needs action today: an outage, a security incident, a hard deadline, or money being lost now",
+      "false": "Can wait for the normal queue without serious harm"
+    }
+  }
+}

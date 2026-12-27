@@ -1,0 +1,19 @@
+{
+  "department": {
+    "type": "choice",
+    "instructions": "Which department should handle this support ticket?",
+    "criteria": {
+      "billing": "Charges, refunds, invoices, payment methods, billing details",
+      "technical": "Bugs, errors, outages, login or security problems, how to use the product",
+      "sales": "Pricing questions, plans, demos, new purchases, contracts, partnerships"
+    }
+  },
+  "is_urgent": {
+    "type": "noul",
+    "instructions": "Is this ticket urgent?",
+    "criteria": {
+      "true": "Needs action today: an outage, a security incident, a hard deadline, or money being lost now",
+      "false": "Can wait for the normal queue without serious harm"
+    }
+  }
+}

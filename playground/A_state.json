@@ -1,0 +1,22 @@
+{
+  "ticket_00": "I was charged twice for my subscription this month. Please refund the duplicate payment.",
+  "ticket_01": "Our whole team is locked out of the dashboard and we have a client demo in 30 minutes. Please help NOW.",
+  "ticket_02": "Hi, could you tell me what the Enterprise plan includes and whether you offer volume discounts for 200 seats?",
+  "ticket_03": "The export to CSV button does nothing when I click it in Firefox. Chrome works fine, so I can manage for now.",
+  "ticket_04": "My card was declined and it says my account will be suspended today. We run payroll on this, please sort it out immediately.",
+  "ticket_05": "Can I get a copy of the invoice for October? My accountant needs it at some point before the tax season.",
+  "ticket_06": "Production API has been returning 500 errors for every request since 9am. We are losing orders every minute.",
+  "ticket_07": "We're comparing you with two other vendors. Could someone walk us through a demo next month?",
+  "ticket_08": "How do I change the timezone in my profile settings? I can't find the option.",
+  "ticket_09": "We want to sign the annual contract, but our budget expires at 5pm today. Can someone send the order form right away?",
+  "ticket_10": "I cancelled in March but I am still seeing a monthly charge on my bank statement. No rush, but I'd like the money back.",
+  "ticket_11": "Someone I don't recognise has logged in to our admin account and is deleting files right now.",
+  "ticket_12": "Great, another update, and now the app crashes every time I open a report. Love it. Whenever you get around to it, I guess.",
+  "ticket_13": "I'm on the free tier and thinking about upgrading. What would I actually get with Pro that I don't have now?",
+  "ticket_14": "I upgraded to Pro and paid, but the Pro features still don't show up in my account even after logging out and in again.",
+  "ticket_15": "The checkout page on your site throws an error when I try to buy 50 more licences. What is the price for 50, and can I just order through you?",
+  "ticket_16": "Please update the VAT number and company address that appear on our future invoices.",
+  "ticket_17": "You billed us 12,000 instead of 1,200 and the bank is pulling the money tonight. This will overdraw our account.",
+  "ticket_18": "Webhook deliveries are arriving about ten minutes late. It isn't blocking us, but it would be good to know why.",
+  "ticket_19": "Do you have a reseller or partner programme? We're an agency and several of our clients could use your product."
+}
