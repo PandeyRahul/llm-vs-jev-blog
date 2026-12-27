@@ -1,0 +1,21 @@
+#00 conf 1.00 -> deberta-base       billing ok 154 ms
+#01 conf 0.55 -> qwen3:4b@nothink   technical ok 505 ms
+#02 conf 0.99 -> deberta-base       sales ok 168 ms
+#03 conf 0.59 -> qwen3:4b@nothink   technical ok 480 ms
+#04 conf 0.77 -> deberta-base       billing ok 210 ms
+#05 conf 1.00 -> deberta-base       billing ok 150 ms
+#06 conf 0.96 -> deberta-base       technical ok 150 ms
+#07 conf 0.98 -> deberta-base       sales ok 164 ms
+#08 conf 0.39 -> qwen3:4b@nothink   technical ok 455 ms
+#09 conf 1.00 -> deberta-base       sales ok 155 ms
+#10 conf 1.00 -> deberta-base       billing ok 180 ms
+#11 conf 0.86 -> deberta-base       technical ok 144 ms
+#12 conf 0.85 -> deberta-base       technical ok 159 ms
+#13 conf 0.97 -> deberta-base       sales ok 164 ms
+#14 conf 0.38 -> qwen3:4b@nothink   technical ok 504 ms
+#15 conf 0.88 -> deberta-base       sales ok 216 ms
+#16 conf 0.99 -> deberta-base       billing ok 143 ms
+#17 conf 1.00 -> deberta-base       billing ok 155 ms
+#18 conf 0.53 -> qwen3:4b@nothink   technical ok 465 ms
+#19 conf 1.00 -> deberta-base       sales ok 154 ms
+threshold 0.6: 5/20 sent to LLM, department accuracy 20/20 = 100%, median 164 ms

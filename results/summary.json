@@ -1,0 +1,414 @@
+{
+  "models": [
+    {
+      "model": "qwen3:4b",
+      "calls": 60,
+      "errors": 0,
+      "dept_acc": 0.95,
+      "urgent_acc": 0.95,
+      "both_acc": 0.9,
+      "valid_rate": 1.0,
+      "consistency": 1.0,
+      "latency_ms": {
+        "min": 3148.2243000064045,
+        "median": 6803.242549940478,
+        "p95": 21663.544700015336,
+        "max": 32265.004500048235
+      },
+      "confusion": {
+        "billing": {
+          "billing": 6,
+          "technical": 0,
+          "sales": 0,
+          "null": 0
+        },
+        "technical": {
+          "billing": 0,
+          "technical": 8,
+          "sales": 0,
+          "null": 0
+        },
+        "sales": {
+          "billing": 0,
+          "technical": 1,
+          "sales": 5,
+          "null": 0
+        }
+      },
+      "wrong": [
+        {
+          "ticket": 0,
+          "text": "I was charged twice for my subscription this month. Please refund the duplicate payment.",
+          "true": [
+            "billing",
+            false
+          ],
+          "answered": [
+            "billing",
+            true
+          ]
+        },
+        {
+          "ticket": 15,
+          "text": "The checkout page on your site throws an error when I try to buy 50 more licences. What is the price for 50, and can I just order through you?",
+          "true": [
+            "sales",
+            false
+          ],
+          "answered": [
+            "technical",
+            false
+          ]
+        }
+      ],
+      "median_output_tokens": 545.0,
+      "calls_with_thinking": 60
+    },
+    {
+      "model": "qwen3:4b@nothink",
+      "calls": 60,
+      "errors": 0,
+      "dept_acc": 1.0,
+      "urgent_acc": 1.0,
+      "both_acc": 1.0,
+      "valid_rate": 1.0,
+      "consistency": 1.0,
+      "latency_ms": {
+        "min": 269.34160001110286,
+        "median": 300.6983000668697,
+        "p95": 330.9416000265628,
+        "max": 347.1794999204576
+      },
+      "confusion": {
+        "billing": {
+          "billing": 6,
+          "technical": 0,
+          "sales": 0,
+          "null": 0
+        },
+        "technical": {
+          "billing": 0,
+          "technical": 8,
+          "sales": 0,
+          "null": 0
+        },
+        "sales": {
+          "billing": 0,
+          "technical": 0,
+          "sales": 6,
+          "null": 0
+        }
+      },
+      "wrong": [],
+      "median_output_tokens": 16.0,
+      "calls_with_thinking": 0
+    },
+    {
+      "model": "gemma4:e2b",
+      "calls": 60,
+      "errors": 0,
+      "dept_acc": 0.95,
+      "urgent_acc": 0.95,
+      "both_acc": 0.95,
+      "valid_rate": 1.0,
+      "consistency": 1.0,
+      "latency_ms": {
+        "min": 1100.2669999143109,
+        "median": 1453.8489499827847,
+        "p95": 2438.7779999524355,
+        "max": 3578.418100019917
+      },
+      "confusion": {
+        "billing": {
+          "billing": 6,
+          "technical": 0,
+          "sales": 0,
+          "null": 0
+        },
+        "technical": {
+          "billing": 0,
+          "technical": 8,
+          "sales": 0,
+          "null": 0
+        },
+        "sales": {
+          "billing": 0,
+          "technical": 1,
+          "sales": 5,
+          "null": 0
+        }
+      },
+      "wrong": [
+        {
+          "ticket": 15,
+          "text": "The checkout page on your site throws an error when I try to buy 50 more licences. What is the price for 50, and can I just order through you?",
+          "true": [
+            "sales",
+            false
+          ],
+          "answered": [
+            "technical",
+            true
+          ]
+        }
+      ],
+      "median_output_tokens": 228.5,
+      "calls_with_thinking": 60
+    },
+    {
+      "model": "gemma4:e2b@nothink",
+      "calls": 60,
+      "errors": 0,
+      "dept_acc": 0.95,
+      "urgent_acc": 0.95,
+      "both_acc": 0.9,
+      "valid_rate": 1.0,
+      "consistency": 1.0,
+      "latency_ms": {
+        "min": 200.94920007977635,
+        "median": 249.87770000007004,
+        "p95": 287.8680999856442,
+        "max": 491.37329997029155
+      },
+      "confusion": {
+        "billing": {
+          "billing": 6,
+          "technical": 0,
+          "sales": 0,
+          "null": 0
+        },
+        "technical": {
+          "billing": 0,
+          "technical": 8,
+          "sales": 0,
+          "null": 0
+        },
+        "sales": {
+          "billing": 0,
+          "technical": 1,
+          "sales": 5,
+          "null": 0
+        }
+      },
+      "wrong": [
+        {
+          "ticket": 0,
+          "text": "I was charged twice for my subscription this month. Please refund the duplicate payment.",
+          "true": [
+            "billing",
+            false
+          ],
+          "answered": [
+            "billing",
+            true
+          ]
+        },
+        {
+          "ticket": 15,
+          "text": "The checkout page on your site throws an error when I try to buy 50 more licences. What is the price for 50, and can I just order through you?",
+          "true": [
+            "sales",
+            false
+          ],
+          "answered": [
+            "technical",
+            false
+          ]
+        }
+      ],
+      "median_output_tokens": 18.0,
+      "calls_with_thinking": 0
+    },
+    {
+      "model": "deberta-base",
+      "calls": 60,
+      "errors": 0,
+      "dept_acc": 0.95,
+      "urgent_acc": 1.0,
+      "both_acc": 0.95,
+      "valid_rate": 1.0,
+      "consistency": 1.0,
+      "latency_ms": {
+        "min": 132.54959997721016,
+        "median": 166.25990002648905,
+        "p95": 223.9201000193134,
+        "max": 595.6360000418499
+      },
+      "confusion": {
+        "billing": {
+          "billing": 6,
+          "technical": 0,
+          "sales": 0,
+          "null": 0
+        },
+        "technical": {
+          "billing": 0,
+          "technical": 7,
+          "sales": 1,
+          "null": 0
+        },
+        "sales": {
+          "billing": 0,
+          "technical": 0,
+          "sales": 6,
+          "null": 0
+        }
+      },
+      "wrong": [
+        {
+          "ticket": 1,
+          "text": "Our whole team is locked out of the dashboard and we have a client demo in 30 minutes. Please help NOW.",
+          "true": [
+            "technical",
+            true
+          ],
+          "answered": [
+            "sales",
+            true
+          ],
+          "confidence": [
+            0.5502668023109436,
+            0.5502668023109436,
+            0.5502668023109436
+          ],
+          "p_urgent": [
+            0.9366708993911743,
+            0.9366708993911743,
+            0.9366708993911743
+          ]
+        }
+      ]
+    },
+    {
+      "model": "deberta-large",
+      "calls": 60,
+      "errors": 0,
+      "dept_acc": 1.0,
+      "urgent_acc": 0.95,
+      "both_acc": 0.95,
+      "valid_rate": 1.0,
+      "consistency": 1.0,
+      "latency_ms": {
+        "min": 414.740200038068,
+        "median": 538.5852999752387,
+        "p95": 770.845599938184,
+        "max": 928.5932000493631
+      },
+      "confusion": {
+        "billing": {
+          "billing": 6,
+          "technical": 0,
+          "sales": 0,
+          "null": 0
+        },
+        "technical": {
+          "billing": 0,
+          "technical": 8,
+          "sales": 0,
+          "null": 0
+        },
+        "sales": {
+          "billing": 0,
+          "technical": 0,
+          "sales": 6,
+          "null": 0
+        }
+      },
+      "wrong": [
+        {
+          "ticket": 0,
+          "text": "I was charged twice for my subscription this month. Please refund the duplicate payment.",
+          "true": [
+            "billing",
+            false
+          ],
+          "answered": [
+            "billing",
+            true
+          ],
+          "confidence": [
+            0.9956439733505249,
+            0.9956439733505249,
+            0.9956439733505249
+          ],
+          "p_urgent": [
+            0.7653388977050781,
+            0.7653388977050781,
+            0.7653388977050781
+          ]
+        }
+      ]
+    }
+  ],
+  "router_first": "deberta-base",
+  "router_llm": "qwen3:4b@nothink",
+  "chosen_threshold": 0.6,
+  "sweep": [
+    {
+      "threshold": 0.0,
+      "sent_to_llm": 0.0,
+      "dept_acc": 0.95,
+      "median_ms": 166.25990002648905
+    },
+    {
+      "threshold": 0.1,
+      "sent_to_llm": 0.0,
+      "dept_acc": 0.95,
+      "median_ms": 166.25990002648905
+    },
+    {
+      "threshold": 0.2,
+      "sent_to_llm": 0.0,
+      "dept_acc": 0.95,
+      "median_ms": 166.25990002648905
+    },
+    {
+      "threshold": 0.3,
+      "sent_to_llm": 0.0,
+      "dept_acc": 0.95,
+      "median_ms": 166.25990002648905
+    },
+    {
+      "threshold": 0.4,
+      "sent_to_llm": 0.1,
+      "dept_acc": 0.95,
+      "median_ms": 168.99520001607016
+    },
+    {
+      "threshold": 0.5,
+      "sent_to_llm": 0.1,
+      "dept_acc": 0.95,
+      "median_ms": 168.99520001607016
+    },
+    {
+      "threshold": 0.6,
+      "sent_to_llm": 0.25,
+      "dept_acc": 1.0,
+      "median_ms": 177.56434995681047
+    },
+    {
+      "threshold": 0.7,
+      "sent_to_llm": 0.25,
+      "dept_acc": 1.0,
+      "median_ms": 177.56434995681047
+    },
+    {
+      "threshold": 0.8,
+      "sent_to_llm": 0.3,
+      "dept_acc": 1.0,
+      "median_ms": 179.1038000374101
+    },
+    {
+      "threshold": 0.9,
+      "sent_to_llm": 0.45,
+      "dept_acc": 1.0,
+      "median_ms": 210.56139998836443
+    },
+    {
+      "threshold": 1.0,
+      "sent_to_llm": 1.0,
+      "dept_acc": 1.0,
+      "median_ms": 475.69449996808544
+    }
+  ]
+}
